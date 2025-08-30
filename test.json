@@ -1,0 +1,156 @@
+source /Users/datasense/Desktop/langgraph-chatbot/.venv/bin/activate
+/Users/datasense/Desktop/langgraph-chatbot/.venv/bin/python /Users/datasense/Desktop/langgraph-chatbot/graph.py
+(base) datasense@DataSenses-MacBook-Pro langgraph-chatbot % source /Users/datasense/Desktop/langgraph-chatbot/.venv/bin/
+activate
+(langgraph-chatbot) (base) datasense@DataSenses-MacBook-Pro langgraph-chatbot % /Users/datasense/Desktop/langgraph-chatb
+ot/.venv/bin/python /Users/datasense/Desktop/langgraph-chatbot/graph.py
+Enter Your Question Here: What is the Capital of USA?
+
+--- QUESTION ---
+{
+  "question": "What is the Capital of USA?"
+}
+
+--- RAW_LLM_RESPONSE_WITH_TOOL_CALLS ---
+{
+  "type": "ai",
+  "content": "The capital of the United States of America is Washington, D.C.",
+  "tool_calls": []
+}
+
+=== STATE_AFTER_NODE: llm-response ===
+{
+  "messages": [
+    {
+      "type": "human",
+      "content": "What is the Capital of USA?"
+    },
+    {
+      "type": "ai",
+      "content": "The capital of the United States of America is Washington, D.C.",
+      "tool_calls": []
+    }
+  ]
+}
+
+--- FINAL_ANSWER ---
+{
+  "final_answer": "The capital of the United States of America is Washington, D.C."
+}
+Enter Your Question Here: What are the Top Trending Movies as of June 2025?
+
+--- QUESTION ---
+{
+  "question": "What are the Top Trending Movies as of June 2025?"
+}
+
+--- RAW_LLM_RESPONSE_WITH_TOOL_CALLS ---
+{
+  "type": "ai",
+  "content": "",
+  "tool_calls": [
+    {
+      "name": "tavily_search",
+      "args": {
+        "query": "top trending movies June 2025",
+        "search_depth": "advanced"
+      },
+      "id": "call_wruu9xooUszDpkJ0RaPRM2Xj",
+      "type": "tool_call"
+    }
+  ]
+}
+
+=== STATE_AFTER_NODE: llm-response ===
+{
+  "messages": [
+    {
+      "type": "human",
+      "content": "What are the Top Trending Movies as of June 2025?"
+    },
+    {
+      "type": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "tavily_search",
+          "args": {
+            "query": "top trending movies June 2025",
+            "search_depth": "advanced"
+          },
+          "id": "call_wruu9xooUszDpkJ0RaPRM2Xj",
+          "type": "tool_call"
+        }
+      ]
+    }
+  ]
+}
+
+--- TOOL_MESSAGE_RETURNED ---
+{
+  "type": "tool",
+  "name": "tavily_search",
+  "tool_call_id": "call_wruu9xooUszDpkJ0RaPRM2Xj",
+  "content": "{\"query\": \"top trending movies June 2025\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.youtube.com/watch?v=ik3K-9CxRHA\", \"title\": \"June 2025 Movies Ranked\", \"content\": \"# June 2025 Movies Ranked\\n## Cody Leach\\n199000 subscribers\\n1583 likes\\n\\n### Description\\n30936 views\\nPosted: 1 Jul 2025\\nSummer movie season is here! I was able to see 8 new releases in June and here is how I rank them from worst to best.\\n\\n0:00 - Intro\\n0:49 - M3GAN 2.0\\n3:07 - Predator: Killer of Killers\\n7:24 - How to Train Your Dragon\\n9:31 - The Life of Chuck\\n13:44 - 28 Years Later\\n17:09 - Ballerina\\n19:06 - Dangerous Animals\\n21:39 - F1 The Movie\\n\\nCody J Leach\\nPO Box 889\\nRincon, GA 31326 [...] bring it on. Coming in at number six, we How to Train Your Dragon have How to Train Your Dragon. Now, I have only ever watched these movies once, but I really enjoy that uh animated trilogy. For somebody who just got done saying I don't really get into animation much, those were really enjoyable films. Very wholesome, great characters, uh balancing really cool animation with like a nice little sweet message and and uh the relationship between Toothless and Hiccup. So, when they said they were [...] general, not really my thing. Of course, there have been some great ones. Just like two years ago, Gran Turismo was a big surprise for me. Ended up in my top 10. Uh, so I went to go check this one out a little bit early with a friend. And what I will say is that this, much like Top Gun Maverick, who there's a lot of the same creative uh team here making this film, really scratches that itch of those old school summer blockbusters that just made you feel good. You had good fun characters brought\", \"score\": 0.8790744, \"raw_content\": null}, {\"url\": \"https://editorial.rottentomatoes.com/guide/best-new-movies/\", \"title\": \"Best New Movies of 2025, Ranked by Tomatometer\", \"content\": \"Image 1\\n\\u00a9 Neon /Courtesy Everett Collection\\n\\\\ \\\\ \\\\\\n\\\\\\\\The latest:\\\\\\\\ We break past 100 Certified Fresh features for 2025 with the latest crop of winners: Spike Lee\\u2019s \\\\\\\\\\\\_Highest 2 Lowest\\\\_\\\\\\\\, Bob Odenkirk action sequel \\\\\\\\\\\\_Nobody 2\\\\_\\\\\\\\, plus \\\\\\\\\\\\_Splitsville\\\\_\\\\\\\\, \\\\\\\\\\\\_Wild Diamond\\\\_\\\\\\\\, \\\\\\\\\\\\_Viet and Nam\\\\_\\\\\\\\, \\\\\\\\\\\\_Plainclothes\\\\_\\\\\\\\, \\\\\\\\\\\\_Holy Cow\\\\_\\\\\\\\, \\\\\\\\\\\\_Strange Harvest\\\\_\\\\\\\\, and \\\\\\\\\\\\_Julie Keeps Quiet\\\\_\\\\\\\\. [...] Previously: \\\\\\\\\\\\_Weapons\\\\_\\\\\\\\, \\\\\\\\\\\\_Freakier Friday\\\\_\\\\\\\\, \\\\\\\\\\\\_Architecton\\\\_\\\\\\\\, \\\\\\\\Naked Gun\\\\\\\\, \\\\\\\\Together\\\\\\\\, forever. Along with \\\\\\\\\\\\_Twinless\\\\_\\\\\\\\,\\\\\\\\\\\\_She Rides Shotgun\\\\_\\\\\\\\,\\\\\\\\\\\\_A Traveler\\u2019s Needs\\\\_\\\\\\\\, \\\\\\\\\\\\_I Love My Dad\\\\_\\\\\\\\, and \\\\\\\\\\\\_Shirley\\\\_\\\\\\\\.\\nCertified Fresh DC and Marvel movies in the same month? Say that again! Marvel\\u2019s first family in \\\\_\\\\\\\\The Fantastic Four: First Steps\\\\\\\\\\\\_ has returned from space with the goods.\\n\\\\ \\\\ \\\\ [...] Image 8\\n#6\\nCritics Consensus: An intimate epic that captures the passage of time with melancholic clarity, \\\\_Caught by the Tides\\\\_ might be director Jia Zhangke and star Tao Zhao's most profound collaboration yet.\\nSynopsis: An enduring but fragile love story shared by Qiao Qiao and Guao Bin, set in China, from the early 2000s (\\n#7\\nImage 9\\n#7\\nCritics Consensus: Mocking the pressures of matrimony with a sly wink, \\\\_Sister Midnight\\\\_ is a thrilling genre-bender that's impossible to predict.\", \"score\": 0.8091708, \"raw_content\": null}, {\"url\": \"https://www.movieinsider.com/movies/june/2025\", \"title\": \"June 2025 Movies\", \"content\": \"June \\n   All Months\\n   January\\n   February\\n   March\\n   April\\n   May\\n   June\\n   July\\n   August\\n   September\\n   October\\n   November\\n   December\\n   TBA\\n\\n Filter \\n\\nListGrid\\n\\n Scope \\n\\n Genres \\n\\n Title/Plot or  Person  \\n\\nBest Movies Released June 2025\\n\\n and Loki (Matt Damon), who discover a loophole\\u2026 more \\u00bb\\n\\nBen Affleck, Matt Damon, Chris Rock\\u2026 more \\u00bb\\n\\n Comedy  Fantasy  Re-Release \\n\\n Limited \\n\\n 5 / 5 \\n\\nPlay TrailerPre-Order Now\\n\\n as he grieves the sudden loss of his only child\\u2026 more \\u00bb [...] Simon McBurney, Joe Cole, Andre Holland, Gemma Chan, Toby Jones, Duke Johnson, Tracey Ullman\\n\\n Drama  Mystery \\n\\nScope TBA\\n\\nPlay TrailerRent / Buy\\n\\n   \\u2190 May 2025\\n   2025\\n   Jul 2025 \\u2192\\n\\nAdvertisement\\n\\nWhat would you rather watch this weekend?\\n\\n Eden  \\n\\n Honey Don't!  \\n\\nTrending: Top Movies\", \"score\": 0.7892503, \"raw_content\": null}], \"response_time\": 1.82, \"request_id\": \"522046da-42c3-4b2b-ac69-4bbcb79c454c\"}"
+}
+
+=== STATE_AFTER_NODE: tools ===
+{
+  "messages": [
+    {
+      "type": "tool",
+      "name": "tavily_search",
+      "tool_call_id": "call_wruu9xooUszDpkJ0RaPRM2Xj",
+      "content": "{\"query\": \"top trending movies June 2025\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.youtube.com/watch?v=ik3K-9CxRHA\", \"title\": \"June 2025 Movies Ranked\", \"content\": \"# June 2025 Movies Ranked\\n## Cody Leach\\n199000 subscribers\\n1583 likes\\n\\n### Description\\n30936 views\\nPosted: 1 Jul 2025\\nSummer movie season is here! I was able to see 8 new releases in June and here is how I rank them from worst to best.\\n\\n0:00 - Intro\\n0:49 - M3GAN 2.0\\n3:07 - Predator: Killer of Killers\\n7:24 - How to Train Your Dragon\\n9:31 - The Life of Chuck\\n13:44 - 28 Years Later\\n17:09 - Ballerina\\n19:06 - Dangerous Animals\\n21:39 - F1 The Movie\\n\\nCody J Leach\\nPO Box 889\\nRincon, GA 31326 [...] bring it on. Coming in at number six, we How to Train Your Dragon have How to Train Your Dragon. Now, I have only ever watched these movies once, but I really enjoy that uh animated trilogy. For somebody who just got done saying I don't really get into animation much, those were really enjoyable films. Very wholesome, great characters, uh balancing really cool animation with like a nice little sweet message and and uh the relationship between Toothless and Hiccup. So, when they said they were [...] general, not really my thing. Of course, there have been some great ones. Just like two years ago, Gran Turismo was a big surprise for me. Ended up in my top 10. Uh, so I went to go check this one out a little bit early with a friend. And what I will say is that this, much like Top Gun Maverick, who there's a lot of the same creative uh team here making this film, really scratches that itch of those old school summer blockbusters that just made you feel good. You had good fun characters brought\", \"score\": 0.8790744, \"raw_content\": null}, {\"url\": \"https://editorial.rottentomatoes.com/guide/best-new-movies/\", \"title\": \"Best New Movies of 2025, Ranked by Tomatometer\", \"content\": \"Image 1\\n\\u00a9 Neon /Courtesy Everett Collection\\n\\\\ \\\\ \\\\\\n\\\\\\\\The latest:\\\\\\\\ We break past 100 Certified Fresh features for 2025 with the latest crop of winners: Spike Lee\\u2019s \\\\\\\\\\\\_Highest 2 Lowest\\\\_\\\\\\\\, Bob Odenkirk action sequel \\\\\\\\\\\\_Nobody 2\\\\_\\\\\\\\, plus \\\\\\\\\\\\_Splitsville\\\\_\\\\\\\\, \\\\\\\\\\\\_Wild Diamond\\\\_\\\\\\\\, \\\\\\\\\\\\_Viet and Nam\\\\_\\\\\\\\, \\\\\\\\\\\\_Plainclothes\\\\_\\\\\\\\, \\\\\\\\\\\\_Holy Cow\\\\_\\\\\\\\, \\\\\\\\\\\\_Strange Harvest\\\\_\\\\\\\\, and \\\\\\\\\\\\_Julie Keeps Quiet\\\\_\\\\\\\\. [...] Previously: \\\\\\\\\\\\_Weapons\\\\_\\\\\\\\, \\\\\\\\\\\\_Freakier Friday\\\\_\\\\\\\\, \\\\\\\\\\\\_Architecton\\\\_\\\\\\\\, \\\\\\\\Naked Gun\\\\\\\\, \\\\\\\\Together\\\\\\\\, forever. Along with \\\\\\\\\\\\_Twinless\\\\_\\\\\\\\,\\\\\\\\\\\\_She Rides Shotgun\\\\_\\\\\\\\,\\\\\\\\\\\\_A Traveler\\u2019s Needs\\\\_\\\\\\\\, \\\\\\\\\\\\_I Love My Dad\\\\_\\\\\\\\, and \\\\\\\\\\\\_Shirley\\\\_\\\\\\\\.\\nCertified Fresh DC and Marvel movies in the same month? Say that again! Marvel\\u2019s first family in \\\\_\\\\\\\\The Fantastic Four: First Steps\\\\\\\\\\\\_ has returned from space with the goods.\\n\\\\ \\\\ \\\\ [...] Image 8\\n#6\\nCritics Consensus: An intimate epic that captures the passage of time with melancholic clarity, \\\\_Caught by the Tides\\\\_ might be director Jia Zhangke and star Tao Zhao's most profound collaboration yet.\\nSynopsis: An enduring but fragile love story shared by Qiao Qiao and Guao Bin, set in China, from the early 2000s (\\n#7\\nImage 9\\n#7\\nCritics Consensus: Mocking the pressures of matrimony with a sly wink, \\\\_Sister Midnight\\\\_ is a thrilling genre-bender that's impossible to predict.\", \"score\": 0.8091708, \"raw_content\": null}, {\"url\": \"https://www.movieinsider.com/movies/june/2025\", \"title\": \"June 2025 Movies\", \"content\": \"June \\n   All Months\\n   January\\n   February\\n   March\\n   April\\n   May\\n   June\\n   July\\n   August\\n   September\\n   October\\n   November\\n   December\\n   TBA\\n\\n Filter \\n\\nListGrid\\n\\n Scope \\n\\n Genres \\n\\n Title/Plot or  Person  \\n\\nBest Movies Released June 2025\\n\\n and Loki (Matt Damon), who discover a loophole\\u2026 more \\u00bb\\n\\nBen Affleck, Matt Damon, Chris Rock\\u2026 more \\u00bb\\n\\n Comedy  Fantasy  Re-Release \\n\\n Limited \\n\\n 5 / 5 \\n\\nPlay TrailerPre-Order Now\\n\\n as he grieves the sudden loss of his only child\\u2026 more \\u00bb [...] Simon McBurney, Joe Cole, Andre Holland, Gemma Chan, Toby Jones, Duke Johnson, Tracey Ullman\\n\\n Drama  Mystery \\n\\nScope TBA\\n\\nPlay TrailerRent / Buy\\n\\n   \\u2190 May 2025\\n   2025\\n   Jul 2025 \\u2192\\n\\nAdvertisement\\n\\nWhat would you rather watch this weekend?\\n\\n Eden  \\n\\n Honey Don't!  \\n\\nTrending: Top Movies\", \"score\": 0.7892503, \"raw_content\": null}], \"response_time\": 1.82, \"request_id\": \"522046da-42c3-4b2b-ac69-4bbcb79c454c\"}"
+    }
+  ]
+}
+
+--- RAW_LLM_RESPONSE_WITH_TOOL_CALLS ---
+{
+  "type": "ai",
+  "content": "As of June 2025, some of the top trending movies according to recent rankings and industry sources include:\n\n1. M3GAN 2.0\n2. Predator: Killer of Killers\n3. How to Train Your Dragon (likely a new film or re-release in the franchise)\n4. The Life of Chuck\n5. 28 Years Later\n6. Ballerina\n7. Dangerous Animals\n8. F1 The Movie\n\nAdditionally, critics and outlets like Rotten Tomatoes highlight new, buzzy films for 2025 such as:\n- Highest 2 Lowest (by Spike Lee)\n- Nobody 2 (Bob Odenkirk action sequel)\n- Splitsville\n- Wild Diamond\n- Viet and Nam\n- Plainclothes\n- Holy Cow\n- Strange Harvest\n- Julie Keeps Quiet\n- The Fantastic Four: First Steps (new Marvel release)\n\nThese titles represent a mix of action, animation, drama, and sequels/reboots topping audience and critic lists for June 2025.",
+  "tool_calls": []
+}
+
+=== STATE_AFTER_NODE: llm-response ===
+{
+  "messages": [
+    {
+      "type": "human",
+      "content": "What are the Top Trending Movies as of June 2025?"
+    },
+    {
+      "type": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "tavily_search",
+          "args": {
+            "query": "top trending movies June 2025",
+            "search_depth": "advanced"
+          },
+          "id": "call_wruu9xooUszDpkJ0RaPRM2Xj",
+          "type": "tool_call"
+        }
+      ]
+    },
+    {
+      "type": "tool",
+      "name": "tavily_search",
+      "tool_call_id": "call_wruu9xooUszDpkJ0RaPRM2Xj",
+      "content": "{\"query\": \"top trending movies June 2025\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.youtube.com/watch?v=ik3K-9CxRHA\", \"title\": \"June 2025 Movies Ranked\", \"content\": \"# June 2025 Movies Ranked\\n## Cody Leach\\n199000 subscribers\\n1583 likes\\n\\n### Description\\n30936 views\\nPosted: 1 Jul 2025\\nSummer movie season is here! I was able to see 8 new releases in June and here is how I rank them from worst to best.\\n\\n0:00 - Intro\\n0:49 - M3GAN 2.0\\n3:07 - Predator: Killer of Killers\\n7:24 - How to Train Your Dragon\\n9:31 - The Life of Chuck\\n13:44 - 28 Years Later\\n17:09 - Ballerina\\n19:06 - Dangerous Animals\\n21:39 - F1 The Movie\\n\\nCody J Leach\\nPO Box 889\\nRincon, GA 31326 [...] bring it on. Coming in at number six, we How to Train Your Dragon have How to Train Your Dragon. Now, I have only ever watched these movies once, but I really enjoy that uh animated trilogy. For somebody who just got done saying I don't really get into animation much, those were really enjoyable films. Very wholesome, great characters, uh balancing really cool animation with like a nice little sweet message and and uh the relationship between Toothless and Hiccup. So, when they said they were [...] general, not really my thing. Of course, there have been some great ones. Just like two years ago, Gran Turismo was a big surprise for me. Ended up in my top 10. Uh, so I went to go check this one out a little bit early with a friend. And what I will say is that this, much like Top Gun Maverick, who there's a lot of the same creative uh team here making this film, really scratches that itch of those old school summer blockbusters that just made you feel good. You had good fun characters brought\", \"score\": 0.8790744, \"raw_content\": null}, {\"url\": \"https://editorial.rottentomatoes.com/guide/best-new-movies/\", \"title\": \"Best New Movies of 2025, Ranked by Tomatometer\", \"content\": \"Image 1\\n\\u00a9 Neon /Courtesy Everett Collection\\n\\\\ \\\\ \\\\\\n\\\\\\\\The latest:\\\\\\\\ We break past 100 Certified Fresh features for 2025 with the latest crop of winners: Spike Lee\\u2019s \\\\\\\\\\\\_Highest 2 Lowest\\\\_\\\\\\\\, Bob Odenkirk action sequel \\\\\\\\\\\\_Nobody 2\\\\_\\\\\\\\, plus \\\\\\\\\\\\_Splitsville\\\\_\\\\\\\\, \\\\\\\\\\\\_Wild Diamond\\\\_\\\\\\\\, \\\\\\\\\\\\_Viet and Nam\\\\_\\\\\\\\, \\\\\\\\\\\\_Plainclothes\\\\_\\\\\\\\, \\\\\\\\\\\\_Holy Cow\\\\_\\\\\\\\, \\\\\\\\\\\\_Strange Harvest\\\\_\\\\\\\\, and \\\\\\\\\\\\_Julie Keeps Quiet\\\\_\\\\\\\\. [...] Previously: \\\\\\\\\\\\_Weapons\\\\_\\\\\\\\, \\\\\\\\\\\\_Freakier Friday\\\\_\\\\\\\\, \\\\\\\\\\\\_Architecton\\\\_\\\\\\\\, \\\\\\\\Naked Gun\\\\\\\\, \\\\\\\\Together\\\\\\\\, forever. Along with \\\\\\\\\\\\_Twinless\\\\_\\\\\\\\,\\\\\\\\\\\\_She Rides Shotgun\\\\_\\\\\\\\,\\\\\\\\\\\\_A Traveler\\u2019s Needs\\\\_\\\\\\\\, \\\\\\\\\\\\_I Love My Dad\\\\_\\\\\\\\, and \\\\\\\\\\\\_Shirley\\\\_\\\\\\\\.\\nCertified Fresh DC and Marvel movies in the same month? Say that again! Marvel\\u2019s first family in \\\\_\\\\\\\\The Fantastic Four: First Steps\\\\\\\\\\\\_ has returned from space with the goods.\\n\\\\ \\\\ \\\\ [...] Image 8\\n#6\\nCritics Consensus: An intimate epic that captures the passage of time with melancholic clarity, \\\\_Caught by the Tides\\\\_ might be director Jia Zhangke and star Tao Zhao's most profound collaboration yet.\\nSynopsis: An enduring but fragile love story shared by Qiao Qiao and Guao Bin, set in China, from the early 2000s (\\n#7\\nImage 9\\n#7\\nCritics Consensus: Mocking the pressures of matrimony with a sly wink, \\\\_Sister Midnight\\\\_ is a thrilling genre-bender that's impossible to predict.\", \"score\": 0.8091708, \"raw_content\": null}, {\"url\": \"https://www.movieinsider.com/movies/june/2025\", \"title\": \"June 2025 Movies\", \"content\": \"June \\n   All Months\\n   January\\n   February\\n   March\\n   April\\n   May\\n   June\\n   July\\n   August\\n   September\\n   October\\n   November\\n   December\\n   TBA\\n\\n Filter \\n\\nListGrid\\n\\n Scope \\n\\n Genres \\n\\n Title/Plot or  Person  \\n\\nBest Movies Released June 2025\\n\\n and Loki (Matt Damon), who discover a loophole\\u2026 more \\u00bb\\n\\nBen Affleck, Matt Damon, Chris Rock\\u2026 more \\u00bb\\n\\n Comedy  Fantasy  Re-Release \\n\\n Limited \\n\\n 5 / 5 \\n\\nPlay TrailerPre-Order Now\\n\\n as he grieves the sudden loss of his only child\\u2026 more \\u00bb [...] Simon McBurney, Joe Cole, Andre Holland, Gemma Chan, Toby Jones, Duke Johnson, Tracey Ullman\\n\\n Drama  Mystery \\n\\nScope TBA\\n\\nPlay TrailerRent / Buy\\n\\n   \\u2190 May 2025\\n   2025\\n   Jul 2025 \\u2192\\n\\nAdvertisement\\n\\nWhat would you rather watch this weekend?\\n\\n Eden  \\n\\n Honey Don't!  \\n\\nTrending: Top Movies\", \"score\": 0.7892503, \"raw_content\": null}], \"response_time\": 1.82, \"request_id\": \"522046da-42c3-4b2b-ac69-4bbcb79c454c\"}"
+    },
+    {
+      "type": "ai",
+      "content": "As of June 2025, some of the top trending movies according to recent rankings and industry sources include:\n\n1. M3GAN 2.0\n2. Predator: Killer of Killers\n3. How to Train Your Dragon (likely a new film or re-release in the franchise)\n4. The Life of Chuck\n5. 28 Years Later\n6. Ballerina\n7. Dangerous Animals\n8. F1 The Movie\n\nAdditionally, critics and outlets like Rotten Tomatoes highlight new, buzzy films for 2025 such as:\n- Highest 2 Lowest (by Spike Lee)\n- Nobody 2 (Bob Odenkirk action sequel)\n- Splitsville\n- Wild Diamond\n- Viet and Nam\n- Plainclothes\n- Holy Cow\n- Strange Harvest\n- Julie Keeps Quiet\n- The Fantastic Four: First Steps (new Marvel release)\n\nThese titles represent a mix of action, animation, drama, and sequels/reboots topping audience and critic lists for June 2025.",
+      "tool_calls": []
+    }
+  ]
+}
+
+--- FINAL_ANSWER ---
+{
+  "final_answer": "As of June 2025, some of the top trending movies according to recent rankings and industry sources include:\n\n1. M3GAN 2.0\n2. Predator: Killer of Killers\n3. How to Train Your Dragon (likely a new film or re-release in the franchise)\n4. The Life of Chuck\n5. 28 Years Later\n6. Ballerina\n7. Dangerous Animals\n8. F1 The Movie\n\nAdditionally, critics and outlets like Rotten Tomatoes highlight new, buzzy films for 2025 such as:\n- Highest 2 Lowest (by Spike Lee)\n- Nobody 2 (Bob Odenkirk action sequel)\n- Splitsville\n- Wild Diamond\n- Viet and Nam\n- Plainclothes\n- Holy Cow\n- Strange Harvest\n- Julie Keeps Quiet\n- The Fantastic Four: First Steps (new Marvel release)\n\nThese titles represent a mix of action, animation, drama, and sequels/reboots topping audience and critic lists for June 2025."
+}
+Enter Your Question Here: 
